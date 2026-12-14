@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased changes
 
+## v3.0.1-beta.1 (2026-12-15)
+
 ### Feature
 - 在分享报告中收录脱敏的握手、定位和跳转诊断 [`6b5672321`](https://github.com/netcookies/isulewTools/commit/6b5672321)
 - 记录车辆界面跳转各阶段的处理结果 [`38c33fc05`](https://github.com/netcookies/isulewTools/commit/38c33fc05)
@@ -68,6 +70,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - 补充发布缓存的校验和并发边界 [`5d9f545be`](https://github.com/netcookies/isulewTools/commit/5d9f545be)
 
 ### Chore
+- bump version for local publish v3.0.1-beta.1 [skip ci] [`87b2f26ed`](https://github.com/netcookies/isulewTools/commit/87b2f26ed)
 - bump version for local publish v3.0.0 [skip ci] [`5d49f6808`](https://github.com/netcookies/isulewTools/commit/5d49f6808)
 - 预留 v3.0.0-beta.88 单车候选 [skip ci] [`d3f1806cf`](https://github.com/netcookies/isulewTools/commit/d3f1806cf)
 - 预留 v3.0.0-beta.87 单车候选 [skip ci] [`91097e6fe`](https://github.com/netcookies/isulewTools/commit/91097e6fe)
