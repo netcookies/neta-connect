@@ -6,6 +6,53 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased changes
 
+## v3.0.1-beta.6 (2026-12-20)
+
+### Feature
+- 在聚合备份和快照中支持桌面布局恢复 [`999293758`](https://github.com/netcookies/isulewTools/commit/999293758)
+- 保留桌面布局并完善编辑与小组件管理 [`c47817870`](https://github.com/netcookies/isulewTools/commit/c47817870)
+- 记录 RAOP 启动和 iAP2 重置诊断 [`1ecf088c2`](https://github.com/netcookies/isulewTools/commit/1ecf088c2)
+- 增加 Vehicle State 会话诊断 [`3689f64ca`](https://github.com/netcookies/isulewTools/commit/3689f64ca)
+- 接入实验性 Vehicle State 并修复 iAP2 链路恢复 [`6e494052f`](https://github.com/netcookies/isulewTools/commit/6e494052f)
+- 在行程记录中显示航位推算拒绝原因 [`ba1efaf07`](https://github.com/netcookies/isulewTools/commit/ba1efaf07)
+- 为 DR 输入加入 IMU flush 聚合诊断 [`6c3d6b577`](https://github.com/netcookies/isulewTools/commit/6c3d6b577)
+- 支持停车后回看本次行程的定位与推算记录 [`218d47a0d`](https://github.com/netcookies/isulewTools/commit/218d47a0d)
+- 在分享报告中记录 MFi4 绑定后的能力协商 [`3dbd1f999`](https://github.com/netcookies/isulewTools/commit/3dbd1f999)
+
+### Bug Fixes
+- 限制延迟蓝牙恢复只作用于原上电周期 [skip ci] [`5aeecdfad`](https://github.com/netcookies/isulewTools/commit/5aeecdfad)
+- 拒绝无法恢复任何布局项的桌面备份 [`0900bd9d0`](https://github.com/netcookies/isulewTools/commit/0900bd9d0)
+- 按车辆电源状态收敛自动连接与恢复 [`36a242a46`](https://github.com/netcookies/isulewTools/commit/36a242a46)
+- 校正换挡边界的航位推算 [`6f6b4a897`](https://github.com/netcookies/isulewTools/commit/6f6b4a897)
+- 投屏窗口重绑前暂停帧恢复请求 [`5a5937eca`](https://github.com/netcookies/isulewTools/commit/5a5937eca)
+- 收紧停车位置保存与恢复条件 [`12e9e23db`](https://github.com/netcookies/isulewTools/commit/12e9e23db)
+- 隔离远程安装暂存并收紧清理条件 [`e5389f213`](https://github.com/netcookies/isulewTools/commit/e5389f213)
+- 投屏窗口恢复时请求关键帧 [`a54a9ab55`](https://github.com/netcookies/isulewTools/commit/a54a9ab55)
+- 保存停车位置并标明未接续原因 [`a2403fdb1`](https://github.com/netcookies/isulewTools/commit/a2403fdb1)
+- 收敛空闲恢复前后的 iAP2 session 状态 [`7a4a0d068`](https://github.com/netcookies/isulewTools/commit/7a4a0d068)
+- 限定可信恢复授权只用于定位 [`8960bdc14`](https://github.com/netcookies/isulewTools/commit/8960bdc14)
+- 恢复临时失败后的网络校时 [`3cbe72ce4`](https://github.com/netcookies/isulewTools/commit/3cbe72ce4)
+- 重置时避免恢复旧行程 [`2bdf028c0`](https://github.com/netcookies/isulewTools/commit/2bdf028c0)
+- 畸形首样本消耗 IMU flush 屏障 [`ee642e056`](https://github.com/netcookies/isulewTools/commit/ee642e056)
+- GPS 回退时继续等待原生定位 [`41803992b`](https://github.com/netcookies/isulewTools/commit/41803992b)
+- 支持在首次有效定位到达前声明 GPS 能力 [`87f7779be`](https://github.com/netcookies/isulewTools/commit/87f7779be)
+- 修复辅助通道换代后点击车标无法返回车机的问题 [`c60aaf8cf`](https://github.com/netcookies/isulewTools/commit/c60aaf8cf)
+- 恢复车辆启动时缺失的挡位初值 [`1b6708b75`](https://github.com/netcookies/isulewTools/commit/1b6708b75)
+
+### Documentation
+- 统一单车覆盖安装的 ADB 通道规则 [`3f48aee95`](https://github.com/netcookies/isulewTools/commit/3f48aee95)
+- 修订桌面八钮工具栏与多选批量操作规范 [`1bcfda9e8`](https://github.com/netcookies/isulewTools/commit/1bcfda9e8)
+- 明确单车覆盖安装的传输与校验规范 [`2beb993e0`](https://github.com/netcookies/isulewTools/commit/2beb993e0)
+- 记录 Vehicle State 与可信 AirPlay 例外 [`f0d36920d`](https://github.com/netcookies/isulewTools/commit/f0d36920d)
+
+### Chore
+- bump version for local publish v3.0.1-beta.6 [skip ci] [`b64e82ff0`](https://github.com/netcookies/isulewTools/commit/b64e82ff0)
+- 预留 v3.0.1-beta.5 单车候选 [skip ci] [`c06ce7b3a`](https://github.com/netcookies/isulewTools/commit/c06ce7b3a)
+- 预留 v3.0.1-beta.4 单车候选 [skip ci] [`73af54cec`](https://github.com/netcookies/isulewTools/commit/73af54cec)
+- 更新单车验证默认车机 [`a75ba2e3d`](https://github.com/netcookies/isulewTools/commit/a75ba2e3d)
+- 预留 v3.0.1-beta.3 单车候选 [skip ci] [`d03292252`](https://github.com/netcookies/isulewTools/commit/d03292252)
+- 预留 v3.0.1-beta.2 单车候选 [skip ci] [`f22366d33`](https://github.com/netcookies/isulewTools/commit/f22366d33)
+
 ## v3.0.1-beta.1 (2026-12-15)
 
 ### Feature
