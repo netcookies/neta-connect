@@ -6,6 +6,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased changes
 
+## v3.0.1-beta.7 (2026-12-21)
+
+### Feature
+- 统一桌面与悬浮小组件的连续配置表单和实时预览 [`aecf07925`](https://github.com/netcookies/isulewTools/commit/aecf07925)
+- 支持长按桌面小组件直接进入编辑并选中 [`73543abbb`](https://github.com/netcookies/isulewTools/commit/73543abbb)
+- 为连续滚动的控制栏增加分组定位 [`92810cebe`](https://github.com/netcookies/isulewTools/commit/92810cebe)
+- 增加车辆电源诊断 [`a00855609`](https://github.com/netcookies/isulewTools/commit/a00855609)
+- 区分停车位置保存结果并汇总脱敏诊断 [`08a72b81c`](https://github.com/netcookies/isulewTools/commit/08a72b81c)
+
+### Bug Fixes
+- 避免编辑态纵滑误触外部小组件 [skip ci] [`170cc578b`](https://github.com/netcookies/isulewTools/commit/170cc578b)
+- 让设置草稿栏保持单行并突出未保存状态 [`9c6cc1f2a`](https://github.com/netcookies/isulewTools/commit/9c6cc1f2a)
+- 修复回投画面恢复 [`502e2dd4e`](https://github.com/netcookies/isulewTools/commit/502e2dd4e)
+- 补齐低速航位推算的 CarPlay 航迹角 [`2fa74b4c3`](https://github.com/netcookies/isulewTools/commit/2fa74b4c3)
+
+### Chore
+- bump version for local publish v3.0.1-beta.7 [skip ci] [`e66581f0b`](https://github.com/netcookies/isulewTools/commit/e66581f0b)
+
 ## v3.0.1-beta.6 (2026-12-20)
 
 ### Feature
