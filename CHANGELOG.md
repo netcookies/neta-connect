@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased changes
 
+## v3.0.1-beta.8 (2026-12-22)
+
+### Feature
+- 分阶段记录 RAOP 与 mDNS 停止耗时和回执 [`1c6f816f7`](https://github.com/netcookies/isulewTools/commit/1c6f816f7)
+
+### Bug Fixes
+- 允许同轮 ACL 加入正在派发的被动启动 [skip ci] [`a8a8ab08f`](https://github.com/netcookies/isulewTools/commit/a8a8ab08f)
+- 复用同轮上电启动，避免蓝牙连接触发重复重启 [`2cfbab8e1`](https://github.com/netcookies/isulewTools/commit/2cfbab8e1)
+- 临停保电退出后自动回连 [`9bfc79348`](https://github.com/netcookies/isulewTools/commit/9bfc79348)
+- 将快速重连单轮视频就绪等待上限延至 15 秒 [`aa6e9b2e7`](https://github.com/netcookies/isulewTools/commit/aa6e9b2e7)
+
+### Documentation
+- 记录启动复用边界和 P1 自动恢复的启用条件 [`cb3597c13`](https://github.com/netcookies/isulewTools/commit/cb3597c13)
+
+### Chore
+- bump version for local publish v3.0.1-beta.8 [skip ci] [`7f17ac242`](https://github.com/netcookies/isulewTools/commit/7f17ac242)
+
 ## v3.0.1-beta.7 (2026-12-21)
 
 ### Feature
